@@ -1,8 +1,8 @@
 # Po2432-s-Badges
-Minecraft mod badges. Used on Po2432 projects.
+Minecraft mod badges and banners. Used on Po2432 projects. 
 
 
-Thanks to [Intergrav (Devin)](https://github.com/intergrav) for badge templates.
+Thanks to [Intergrav (Devin)](https://github.com/intergrav) for badge templates. All banners are original work, and not releated to Devin.
 
 Original badges can be found [here](https://github.com/intergrav/devins-badges).
 
